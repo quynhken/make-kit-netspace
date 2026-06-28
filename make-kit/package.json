@@ -1,0 +1,26 @@
+{
+  "name": "@make-kits/shadcn-ds",
+  "version": "1.0.0",
+  "description": "shadcn/ui Design System Kit — component library, design tokens, theme presets and admin layout for Figma Make",
+  "license": "MIT",
+  "author": "your-name",
+  "keywords": ["make-kit", "shadcn-ui", "design-system", "tailwind", "react"],
+  "files": [
+    "guidelines/",
+    "index.ts",
+    "CLAUDE.md"
+  ],
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./guidelines": "./guidelines/Guidelines.md"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "tailwindcss": ">=4"
+  }
+}
